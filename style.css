@@ -1,0 +1,123 @@
+/* Background */
+body{
+        background-repeat:;
+        background-position: cover;
+        background-size: 1224px;
+}
+
+/* Profile pic */
+
+img.profile{
+        width: 200px;
+        border-radius: 400px;
+}
+
+/* owner */
+
+p.Owner{
+        font-size: 50px;
+        background-color: black;
+        background-size: 1px;
+        color: whitesmoke;
+        position:relative;
+        top: -180px;
+        left: 250px;
+}
+
+/* Info and fonts */
+div.c{
+        font-style: oblique;
+        font-size: 80px;
+        background-color: #464;
+}
+div.d{
+        font-style: oblique;
+        font-size: 80px;
+        background-color: #464;
+}
+
+div.e{
+        font-style: oblique;
+        font-weight: bold;
+        font-size: 80px;
+        background-color: #464;
+}
+
+/* About */
+
+a.about{
+        font-size: 50px;
+        position:relative;
+        left: 25px;
+        top: -20px;
+}
+/* Div */
+
+div.a{
+        background-color: black;
+}
+
+/*Text*/
+h1{
+        color: white;
+        background-color: black;
+        font-style: italic;
+        font-size: 80px;
+        position:relative;
+        top: -30px;
+        width: 100%;
+}
+
+h2{
+        font-size: 90px;
+}
+
+/* Background*/
+body.b{
+        width: 100%;
+}
+
+button{
+        font-size: 40px;
+        height: 100px;
+        width: 200px;
+        background-color: aqua;
+        outline-color: ;
+        position:relative;
+        left: -400px;
+        top: 450px;
+        border-width: 10px;
+        border-color: mediumspringgreenred;
+}
+a.b{
+        font-size: 60px;
+        position:relative;
+        top: -80px;
+        left: 400px;
+        
+}
+
+button.img{
+        background-color: darkturquoise;
+        width: 320px;
+        position:relative;
+        left: -110px;
+        top: 130px;
+}
+
+img.bt{
+        width: 1224px;
+        position:relative;
+        left: -5px
+}
+
+div{
+        font-style: italic;
+        color: white;
+        background-color: black;
+}
+
+h3{
+        position:relative;
+        top: -40px;
+}
